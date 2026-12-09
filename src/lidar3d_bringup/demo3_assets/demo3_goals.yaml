@@ -1,0 +1,11 @@
+# 视频三：已知地图上的完整目标，由原 Smac 自行决定路径。
+# 中央箱体横跨两侧目标的直线，未添加任何人工绕行中间点。
+# map 坐标对应原 indoor.yaml；原 spawn/AMCL 初始位置为 (12,3,0)。
+# heading_mode:path_tangent 表示本演示要求到达位置，朝向沿 Smac 路径
+# 末段确定。原 RPP use_rotate_to_heading:false，任意停车朝向不保证可达。
+frame_id: map
+goals:
+  - {name: hall_west, x: 9.5, y: 9.0, yaw: 1.5708, heading_mode: path_tangent, timeout: 180.0, split: false}
+  - {name: central_obstacle_detour, x: 14.5, y: 9.0, yaw: 0.0, heading_mode: path_tangent, timeout: 180.0, split: false}
+  - {name: central_obstacle_return, x: 9.5, y: 9.0, yaw: 3.1416, heading_mode: path_tangent, timeout: 180.0, split: false}
+  - {name: return_start, x: 12.0, y: 3.0, yaw: -1.5708, heading_mode: path_tangent, timeout: 180.0, split: false}

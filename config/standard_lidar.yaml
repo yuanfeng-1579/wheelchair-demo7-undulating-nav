@@ -1,0 +1,21 @@
+# Standard CPU Ray specification used by phase2 sensor_test.launch.py.
+status: implemented
+sensor_type: ray
+horizontal_min_deg: -60.0
+horizontal_max_deg: 60.0
+horizontal_samples: 360
+vertical_min_deg: -50.0
+vertical_max_deg: -5.0
+vertical_samples: 128
+horizontal_resolution: 1
+vertical_resolution: 1
+update_rate_hz: 10.0
+range_min_m: 0.1
+range_max_m: 15.0
+range_noise_stddev_m: 0.01
+mount_height_m: 0.60
+mount_pitch_deg: 0.0
+
+# Static calibration world; 20 physics steps per 10 Hz scan.
+physics_max_step_size_s: 0.005
+physics_update_rate_hz: 200

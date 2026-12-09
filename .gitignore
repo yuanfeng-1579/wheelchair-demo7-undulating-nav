@@ -1,0 +1,15 @@
+# Build, install, logs, caches, and runtime outputs
+build/
+install/
+log/
+results/
+runtime/
+tmp/
+.cache/
+.runtime_home/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.~lock.*#

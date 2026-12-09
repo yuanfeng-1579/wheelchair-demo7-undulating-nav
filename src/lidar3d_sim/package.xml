@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>lidar3d_sim</name><version>0.1.0</version>
+  <description>Independent CPU Ray LiDAR simulation and full-lattice scan bridge.</description>
+  <maintainer email="maintainer@localhost.invalid">Wheelchair LiDAR Research</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+  <depend>gazebo_dev</depend><depend>gazebo_ros</depend><depend>rclcpp</depend>
+  <depend>lidar3d_interfaces</depend><depend>sensor_msgs</depend><depend>diagnostic_msgs</depend><depend>tf2_msgs</depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <depend>geometry_msgs</depend><depend>nav_msgs</depend><depend>std_srvs</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

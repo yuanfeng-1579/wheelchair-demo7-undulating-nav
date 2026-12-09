@@ -1,0 +1,31 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: lidar3d/world
+    Background Color: 48; 48; 48
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Road reference grid
+      Enabled: true
+      Cell Size: 0.1
+      Plane Cell Count: 100
+    - Class: rviz_default_plugins/TF
+      Name: Independent TF
+      Enabled: true
+      Show Names: true
+      Show Axes: true
+      Show Arrows: true
+      Marker Scale: 0.2
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 5.0
+      Pitch: 0.5
+      Yaw: 0.8
+Window Geometry:
+  Width: 1000
+  Height: 720

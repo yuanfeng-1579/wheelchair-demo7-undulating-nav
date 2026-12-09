@@ -1,0 +1,20 @@
+x_min: 0.6
+x_max: 5.0
+y_max: 0.8
+enable_negative: true
+backends:
+  baseline_planar: {}
+  local_surface:
+    surface_fit_sigma: 0.19
+  patchworkpp_local:
+    pw_th_dist: 0.065
+    pw_th_seeds: 0.08
+    pw_uprightness_thr: 0.8
+    surface_localized_pit_edges: true
+    surface_recheck_shallow_ridges: true
+    surface_fast_queries: true
+  tatos_curvature: {}
+_freeze:
+  development_run: dev_20261130T084418Z_b7196ec8
+  seed_first: 710000
+  seed_last: 710020
